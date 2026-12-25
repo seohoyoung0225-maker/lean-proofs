@@ -1,2 +1,4 @@
+import PvsNP.Definitions
+
 def main : IO Unit :=
-  IO.println "Hello, Lean 4!"
+  IO.println "P vs NP Lean project initialized."
